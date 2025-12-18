@@ -1,0 +1,80 @@
+200050   4 3.54 42
+Department ARC:
+200038 Muhammad Ahmed 1 3.74 29
+200022 Ali Malik 1 3.67 36
+200033 Hafsa Ahmed 2 2.66 41
+200043 Ahmed Shah 3 2.66 54
+200025 Maryam Malik 5 3.99 24
+200020 Muhammad Khan 5 3.47 38
+200008 Khadija Hussain 6 3.25 27
+200006 Ali Hussain 6 2.41 18
+Total Students: 8 Average CGPA: 3.23 Max CGPA: 3.99 Min CGPA: 2.41 Avg Credits: 33
+
+Department BBA:
+200029 Fatima Hussain 1 2.07 46
+200016 Ali Khan 2 3.45 39
+200041 Omar Khan 4 2.79 26
+Total Students: 3 Average CGPA: 2.77 Max CGPA: 3.45 Min CGPA: 2.07 Avg Credits: 37
+
+Department CHE:
+200032 Sana Shah 3 2.30 39
+200030 Khadija Shah 6 3.13 29
+200021 Ali Hassan 7 3.81 19
+Total Students: 3 Average CGPA: 3.08 Max CGPA: 3.81 Min CGPA: 2.30 Avg Credits: 29
+
+Department CIV:
+200012 Ahmed Ali 3 3.85 19
+Total Students: 1 Average CGPA: 3.85 Max CGPA: 3.85 Min CGPA: 3.85 Avg Credits: 19
+
+Department CSE:
+200005 Ali Hassan 2 2.67 30
+200035 Maryam Hussain 2 2.47 25
+200002 Hussein Ali 3 3.91 21
+200034 Hussein Ahmed 4 2.94 26
+200004 Hafsa Ali 5 3.87 51
+200027 Ruqayyah Hussain 6 3.97 28
+200040 Ruqayyah Shah 7 3.96 35
+Total Students: 7 Average CGPA: 3.40 Max CGPA: 3.97 Min CGPA: 2.47 Avg Credits: 30
+
+Department ECO:
+200013 Muhammad Shah 2 2.58 51
+200047 Hafsa Shah 2 2.28 42
+200045 Khadija Malik 5 2.16 35
+200023 Aisha Hussain 6 3.93 26
+200031 Ibrahim Hussain 7 2.34 20
+200048 Aisha Hassan 8 3.99 48
+200037 Fatima Ali 8 2.21 41
+Total Students: 7 Average CGPA: 2.78 Max CGPA: 3.99 Min CGPA: 2.16 Avg Credits: 37
+
+Department EEE:
+200014 Khadija Ali 1 3.16 15
+200019 Ruqayyah Malik 7 2.18 34
+Total Students: 2 Average CGPA: 2.67 Max CGPA: 3.16 Min CGPA: 2.18 Avg Credits: 24
+
+Department MAT:
+200003 Sana Malik 1 3.30 45
+200018 Omar Khan 1 3.00 16
+200009 Yousuf Ahmed 3 2.68 19
+200049 Hassan Hassan 4 3.78 19
+200050 Hussein Hassan 4 3.54 42
+200001 Hassan Ahmed 6 2.31 44
+Total Students: 6 Average CGPA: 3.10 Max CGPA: 3.78 Min CGPA: 2.31 Avg Credits: 30
+
+Department MEC:
+200015 Ruqayyah Malik 1 2.76 29
+200007 Yousuf Khan 2 2.21 19
+200036 Muhammad Khan 3 2.60 42
+200024 Zainab Ali 4 3.15 43
+200042 Khadija Ali 5 3.20 30
+200011 Aisha Hassan 5 3.03 52
+200039 Fatima Khan 6 3.60 46
+200028 Maryam Ahmed 6 3.24 35
+200017 Maryam Ali 6 2.42 51
+200010 Ibrahim Ahmed 7 2.85 34
+Total Students: 10 Average CGPA: 2.91 Max CGPA: 3.60 Min CGPA: 2.21 Avg Credits: 38
+
+Department PHY:
+200046 Fatima Shah 1 2.76 33
+200044 Ahmed Shah 5 3.98 35
+200026 Zainab Shah 8 2.15 17
+Total Students: 3 Average CGPA: 2.96 Max CGPA: 3.98 Min CGPA: 2.15 Avg Credits: 28

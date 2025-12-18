@@ -1,0 +1,66 @@
+Elite Tier:
+200012 Ahmed Ali CIV 3.85
+200044 Ahmed Shah PHY 3.98
+200048 Aisha Hassan ECO 3.99
+200023 Aisha Hussain ECO 3.93
+200021 Ali Hassan CHE 3.81
+200004 Hafsa Ali CSE 3.87
+200049 Hassan Hassan MAT 3.78
+200002 Hussein Ali CSE 3.91
+200025 Maryam Malik ARC 3.99
+200038 Muhammad Ahmed ARC 3.74
+200027 Ruqayyah Hussain CSE 3.97
+200040 Ruqayyah Shah CSE 3.96
+Count: 12 Percentage: 23.53%
+
+High Achievers:
+200050    3.54
+200016 Ali Khan BBA 3.45
+200022 Ali Malik ARC 3.67
+200039 Fatima Khan MEC 3.60
+200050 Hussein Hassan MAT 3.54
+200020 Muhammad Khan ARC 3.47
+200003 Sana Malik MAT 3.30
+Count: 7 Percentage: 13.73%
+
+Good Standing:
+200011 Aisha Hassan MEC 3.03
+200014 Khadija Ali EEE 3.16
+200042 Khadija Ali MEC 3.20
+200008 Khadija Hussain ARC 3.25
+200030 Khadija Shah CHE 3.13
+200028 Maryam Ahmed MEC 3.24
+200018 Omar Khan MAT 3.00
+200024 Zainab Ali MEC 3.15
+Count: 8 Percentage: 15.69%
+
+Satisfactory:
+200043 Ahmed Shah ARC 2.66
+200005 Ali Hassan CSE 2.67
+200046 Fatima Shah PHY 2.76
+200033 Hafsa Ahmed ARC 2.66
+200034 Hussein Ahmed CSE 2.94
+200010 Ibrahim Ahmed MEC 2.85
+200036 Muhammad Khan MEC 2.60
+200013 Muhammad Shah ECO 2.58
+200041 Omar Khan BBA 2.79
+200015 Ruqayyah Malik MEC 2.76
+200009 Yousuf Ahmed MAT 2.68
+Count: 11 Percentage: 21.57%
+
+Needs Improvement:
+200006 Ali Hussain ARC 2.41
+200037 Fatima Ali ECO 2.21
+200029 Fatima Hussain BBA 2.07
+200047 Hafsa Shah ECO 2.28
+200001 Hassan Ahmed MAT 2.31
+200031 Ibrahim Hussain ECO 2.34
+200045 Khadija Malik ECO 2.16
+200017 Maryam Ali MEC 2.42
+200035 Maryam Hussain CSE 2.47
+200019 Ruqayyah Malik EEE 2.18
+200032 Sana Shah CHE 2.30
+200007 Yousuf Khan MEC 2.21
+200026 Zainab Shah PHY 2.15
+Count: 13 Percentage: 25.49%
+
